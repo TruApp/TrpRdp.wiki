@@ -2,7 +2,6 @@
 
 * "Reference Documentation":wiki/Reference-Documentation
 * "Multimedia Redirection":wiki/Multimedia-Redirection
-* "Multimedia Redirection":wiki/Multimedia-Redirection
 * "Keyboard":wiki/Keyboard
 * "Windows GDI":wiki/Windows-GDI
 * "Windows Media Center":wiki/Windows-Media-Center
