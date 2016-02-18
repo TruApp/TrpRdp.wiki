@@ -9,7 +9,10 @@ h3. Server Requirement
 The Multimedia Redirection requires the server running the following Windows version:
 
 * Windows 2008 R2: audio and video playback redirection must be enabled manually.
+* Windows 2013 R2: audio and video playback redirection must be enabled manually.
 * Windows 7 Ultimate/Enterprise: works out of the box.
+* Windows 8.1 Ultimate/Enterprise: works out of the box.
+* Windows 10 Ultimate/Enterprise: works out of the box.
 
 Please refer to "this blog":http://blogs.msdn.com/b/rds/archive/2009/07/24/multimedia-redirection-improvements-in-windows-7-and-ws2008-r2-part-1.aspx regarding how to configure Windows 2008 R2.
 
